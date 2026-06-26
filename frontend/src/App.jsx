@@ -35,7 +35,7 @@ export default function ComplianceApp() {
   const linkInputRef = useRef();
 
   // API Base URL - Updated for production
-  const API_BASE_URL = 'https://compliscan-backend.onrender.com';
+  const API_BASE_URL = 'https://compliscan-6pyw.onrender.com';
 
   // Save submissions to localStorage whenever logs change
   useEffect(() => {
